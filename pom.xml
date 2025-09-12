@@ -13,10 +13,15 @@
 	<groupId>com.gestor-estudiantes</groupId>
 	<artifactId>microservice_gestor-estudiantes</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	
 	<name>microservice_gestor-estudiantes</name>
 	<description>Gestor Estudiantes con Micorservicios</description>
 
 	<packaging>pom</packaging>
+
+	<modules>
+		<module>microservice_api_gateway</module>
+	</modules>
 
 	<properties>
 		<java.version>17</java.version>
