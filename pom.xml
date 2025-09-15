@@ -22,6 +22,7 @@
 	<modules>
 		<module>microservice_api_gateway</module>
 		<module>microservice_eureka</module>
+		<module>microservice_config_server</module>
 	</modules>
 
 	<properties>
