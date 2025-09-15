@@ -23,6 +23,7 @@
 		<module>microservice_api_gateway</module>
 		<module>microservice_eureka</module>
 		<module>microservice_config_server</module>
+		<module>microservice_estudiante</module>
 	</modules>
 
 	<properties>
