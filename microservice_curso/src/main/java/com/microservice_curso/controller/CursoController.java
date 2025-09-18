@@ -26,7 +26,12 @@ public class CursoController {
 
     @PostMapping("/registar")
     @ResponseStatus(HttpStatus.CREATED)
-    void saveCurso(@RequestBody Curso curso){
+    public void saveCurso(@RequestBody Curso curso){
         cursoService.save(curso);
+    }
+
+    @GetMapping("/estudiante/{idCurso}")
+    public ResponseEntity<?> findEstudiantesByIdCurso(@PathVariable Long idCurso){
+        return ResponseEntity.ok(cursoService.findEstudianteByIdCurso(idCurso));
     }
 }

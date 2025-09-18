@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: microservicio_curso
+    name: microservicio-curso
   data:
     mongodb:
       host: localhost

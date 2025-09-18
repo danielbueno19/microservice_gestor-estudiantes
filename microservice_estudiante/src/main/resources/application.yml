@@ -3,10 +3,10 @@ server:
 
 spring:
   application:
-   name: microservicio_estudiante
+   name: microservicio-estudiante
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/ms-estudiante
+    url: jdbc:mysql://localhost:3306/ms_estudiante
     username: root
     password: "@12345"
   jpa:

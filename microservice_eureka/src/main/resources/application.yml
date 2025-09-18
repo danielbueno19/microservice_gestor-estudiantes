@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: microservicio_eureka
+    name: microservicio-eureka
   config:
     import: optional:configserver:http://localhost:8888
 
