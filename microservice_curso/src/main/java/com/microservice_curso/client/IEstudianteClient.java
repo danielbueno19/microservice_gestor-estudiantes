@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 import java.util.List;
 
-@FeignClient(name = "microservicio-estudiante", url = "localhost:8090/api/estudiante")
+@FeignClient(name = "microservicio-estudiante", url = "localhost:8080/api/estudiante")
 public interface IEstudianteClient {
 
     @GetMapping("/curso/{idCurso}")
