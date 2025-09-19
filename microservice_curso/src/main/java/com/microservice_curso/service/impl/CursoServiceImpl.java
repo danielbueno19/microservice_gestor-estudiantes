@@ -5,6 +5,7 @@ import com.microservice_curso.dto.EstudianteDto;
 import com.microservice_curso.entity.Curso;
 import com.microservice_curso.http.response.EstudianteByCursoResponse;
 import com.microservice_curso.persistence.ICursoRepository;
+import com.microservice_curso.service.GeneradorSecuenciaIdService;
 import com.microservice_curso.service.ICursoService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -17,6 +18,7 @@ public class CursoServiceImpl implements ICursoService {
 
     private final ICursoRepository cursoRepository;
     private final IEstudianteClient estudianteClient;
+    private final GeneradorSecuenciaIdService generarSecuenciaId;
 
     @Override
     public List<Curso> findAll() {
@@ -30,6 +32,7 @@ public class CursoServiceImpl implements ICursoService {
 
     @Override
     public void save(Curso curso) {
+        curso.setId(generarSecuenciaId.generarSecuenciaId("estudiantes_sequence"));
         cursoRepository.save(curso);
     }
 
