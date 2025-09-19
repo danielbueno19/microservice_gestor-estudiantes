@@ -1,25 +1,5 @@
-server:
-  port: 8080
-
 spring:
   application:
     name: microservicio-apigateway
   config:
     import: optional:configserver:http://localhost:8888
-  cloud:
-    gateway:
-      server:
-        webflux:
-          discovery:
-            locator:
-              enabled: true
-          routes:
-            - id: estudiante
-              uri: http://localhost:8090
-              predicates:
-                - Path=/api/estudiante/**
-
-            - id: curso
-              uri: http://localhost:8091
-              predicates:
-                - Path=/api/curso/**

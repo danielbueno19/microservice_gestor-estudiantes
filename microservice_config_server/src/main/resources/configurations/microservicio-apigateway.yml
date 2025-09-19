@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: microservicio-apigateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true
+          routes:
+            - id: estudiante
+              uri: http://localhost:8090
+              predicates:
+                - Path=/api/estudiante/**
+            - id: curso
+              uri: http://localhost:8091
+              predicates:
+                - Path=/api/curso/**
+eureka:
+  client:
+    register-with-eureka: false
